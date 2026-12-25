@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Avinash Peteti: small free tools that run in your browser</title>
-  <meta name="description" content="Free, open source tools by Avinash Peteti: convert draw.io diagrams to Mermaid, split group expenses offline, and turn a web page into an accessibility report.">
+  <title>Avinash Peteti: small free tools</title>
+  <meta name="description" content="Free, open source tools by Avinash Peteti: convert draw.io diagrams to Mermaid, fix what npm audit fix leaves behind, split group expenses offline, and turn a web page into an accessibility report.">
   <link rel="canonical" href="https://peteti-avinash.github.io/">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -13,13 +13,18 @@
 <body>
   <header>
     <h1>Avinash Peteti</h1>
-    <p>I'm a software engineer. I build small web and Python tools that work without an account or a server, and I fix bugs in open source projects I find useful.</p>
+    <p>I'm a software engineer. I build small web and command-line tools that work without an account or a server, and I fix bugs in open source projects I find useful.</p>
   </header>
   <main>
     <article>
       <h2><a href="drawio-to-mermaid/">draw.io to Mermaid</a></h2>
       <p>Turns a draw.io diagram into Mermaid text for GitHub, GitLab, Notion or Obsidian: flowcharts, class, ER and sequence diagrams. The file never leaves your computer.</p>
       <p class="links"><a href="drawio-to-mermaid/">Open the converter</a> <a href="https://github.com/peteti-avinash/drawio-to-mermaid">Source code</a></p>
+    </article>
+    <article>
+      <h2><a href="https://github.com/peteti-avinash/audit-overrides">audit-overrides</a></h2>
+      <p>Does what <code>npm audit fix</code> leaves to you: fixes vulnerable nested packages with overrides, checks that npm uses them, and drops the ones that break your tests.</p>
+      <p class="links"><a href="https://github.com/peteti-avinash/audit-overrides">How to use it</a></p>
     </article>
     <article>
       <h2><a href="barabar/">Barabar</a></h2>
