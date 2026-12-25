@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://peteti-avinash.github.io/sitemap.xml
+Sitemap: https://peteti-avinash.github.io/real-download/sitemap.xml
