@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peteti-avinash.github.io/sitemap.xml
